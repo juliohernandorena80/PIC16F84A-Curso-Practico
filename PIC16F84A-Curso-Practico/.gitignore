@@ -1,0 +1,22 @@
+# Archivos temporales de compilación CCS C y MPLAB
+*.o
+*.obj
+*.lst
+*.err
+*.sym
+*.tre
+*.sta
+*.esym
+*.ccspjt
+*.pjt
+*.bak
+
+# Archivos temporales de Proteus y Fritzing
+*.pdsbak
+*.DBK
+Last Loaded *.DBK
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
