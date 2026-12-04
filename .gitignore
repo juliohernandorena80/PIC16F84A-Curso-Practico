@@ -1,0 +1,35 @@
+# CCS C Compiler
+*.o
+*.err
+*.lst
+*.cof
+*.sym
+*.tre
+*.sta
+*.hex
+!**/Codigo/*.hex
+
+# MPLAB X / XC8
+build/
+dist/
+nbproject/private/
+*.elf
+*.map
+*.d
+*.p1
+*.pre
+*.as
+*.sdb
+*.hxl
+
+# Proteus ISIS / SimulIDE
+*.pdsprj.DESKTOP*
+*.workspace
+*.autosave
+
+# Backups and operating-system files
+*.BAK
+*.dbk
+.DS_Store
+Thumbs.db
+desktop.ini

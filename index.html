@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curso práctico de PIC16F84A de HardCBA. Aprendé microcontroladores con proyectos guiados, simulación y kit opcional.">
+  <title>Curso PIC16F84A | HardCBA</title>
+  <style>
+    :root { color-scheme: dark; --bg:#071321; --panel:#102238; --line:#24425e; --text:#edf5ff; --muted:#a9bed3; --blue:#2583ff; --green:#20d69a; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:radial-gradient(ellipse at 82% 0,#103963 0,transparent 38%),var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1120px,calc(100% - 40px)); margin:auto; }
+    header { padding:22px 0; border-bottom:1px solid #ffffff16; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { font-weight:850; letter-spacing:.04em; text-decoration:none; }
+    .brand span { color:var(--green); }
+    .nav a:last-child { color:var(--muted); text-decoration:none; }
+    .hero { padding:86px 0 72px; }
+    .eyebrow { color:var(--green); font-weight:750; text-transform:uppercase; letter-spacing:.12em; }
+    h1 { max-width:850px; margin:12px 0 18px; font-size:clamp(2.5rem,7vw,5rem); line-height:1.02; letter-spacing:-.045em; }
+    h1 strong { color:#72b4ff; }
+    .intro { max-width:680px; color:var(--muted); font-size:1.16rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .button { display:inline-block; padding:13px 20px; border-radius:10px; text-decoration:none; font-weight:750; }
+    .primary { color:#041712; background:var(--green); }
+    .secondary { border:1px solid var(--line); background:#102238aa; }
+    section { padding:56px 0; }
+    h2 { margin:0 0 10px; font-size:clamp(1.8rem,4vw,2.5rem); }
+    .sub { margin:0 0 28px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .card { padding:23px; border:1px solid var(--line); border-radius:16px; background:linear-gradient(145deg,#10243a,#0b1a2a); }
+    .card h3 { margin:0 0 10px; }
+    .card p,.card li { color:var(--muted); }
+    .tag { display:inline-block; margin-bottom:14px; padding:4px 9px; border-radius:999px; color:#92ffd8; background:#20d69a1c; font-size:.82rem; }
+    .modules { display:grid; gap:10px; }
+    details { border:1px solid var(--line); border-radius:12px; background:#102238aa; }
+    summary { padding:16px 19px; cursor:pointer; font-weight:700; }
+    details p { margin:0; padding:0 19px 16px; color:var(--muted); }
+    .contact { padding:32px; border:1px solid #2583ff55; border-radius:18px; background:linear-gradient(110deg,#103660,#102238); }
+    footer { padding:24px 0; border-top:1px solid #ffffff16; color:var(--muted); font-size:.92rem; }
+    @media (max-width:760px) { .grid { grid-template-columns:1fr; } .hero { padding:64px 0 48px; } .nav a { font-size:.9rem; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="#" aria-label="HardCBA, inicio">HARD<span>CBA</span></a><a href="#temario">Ver temario</a></nav></header>
+  <main>
+    <section class="wrap hero">
+      <div class="eyebrow">Electrónica práctica · Córdoba, Argentina</div>
+      <h1>Del primer LED a tu propio <strong>PIC16F84A</strong>.</h1>
+      <p class="intro">Aprendé microcontroladores construyendo circuitos reales, entendiendo cada conexión y escribiendo código paso a paso. A tu ritmo, con acompañamiento o con el kit en tu casa.</p>
+      <div class="actions"><a class="button primary" href="https://wa.me/5493515335996?text=Hola%20HardCBA%2C%20quiero%20consultar%20por%20el%20curso%20PIC16F84A.">Consultar por WhatsApp</a><a class="button secondary" href="#temario">Explorar el curso</a></div>
+    </section>
+    <section class="wrap" aria-labelledby="modalidades">
+      <h2 id="modalidades">Elegí cómo aprender</h2><p class="sub">Tres formas de sumarte, según tu experiencia y tus ganas de experimentar.</p>
+      <div class="grid">
+        <article class="card"><span class="tag">A tu ritmo</span><h3>Pack Digital Autoguiado</h3><p>Material descargable, código comentado y guías para avanzar cuando quieras.</p><ul><li>Prácticas paso a paso</li><li>Archivos de simulación y esquemas</li></ul></article>
+        <article class="card"><span class="tag">Con acompañamiento</span><h3>Curso Completo con Videos y Certificado</h3><p>Recorrido guiado con explicaciones en video y una instancia de cierre del curso.</p><ul><li>Clases y proyectos explicados</li><li>Certificado de finalización</li></ul></article>
+        <article class="card"><span class="tag">Experiencia completa</span><h3>Curso Completo + Kit Físico</h3><p>Todo el contenido del curso más los componentes para armar los circuitos en protoboard.</p><ul><li>Kit HardCBA para experimentar</li><li>Prácticas físicas y simuladas</li></ul></article>
+      </div>
+    </section>
+    <section class="wrap" id="temario">
+      <h2>Un recorrido de proyectos</h2><p class="sub">Abrí cada módulo para conocer qué vas a construir.</p>
+      <div class="modules">
+        <details><summary>01 · Entradas y salidas digitales</summary><p>Configuración de GPIO, parpadeo de LED y lectura de pulsadores con antirrebote.</p></details>
+        <details><summary>02 · Displays y multiplexación</summary><p>Codificación de 7 segmentos y visualización dinámica de dos dígitos.</p></details>
+        <details><summary>03 · Timers e interrupciones</summary><p>Base de tiempo con Timer0 y detección de eventos externos en RB0.</p></details>
+        <details><summary>04 · Periféricos avanzados</summary><p>Mensajes en LCD 16x2 y almacenamiento persistente en EEPROM.</p></details>
+        <details><summary>05 · Proyecto final: cronotermostato</summary><p>Integración de visualización, entradas, temperatura y registro con atención a los límites reales del microcontrolador.</p></details>
+      </div>
+    </section>
+    <section class="wrap"><div class="contact"><h2>¿Te sumás?</h2><p>Escribinos y te contamos qué modalidad se adapta mejor a vos.</p><a class="button primary" href="https://wa.me/5493515335996?text=Hola%20HardCBA%2C%20quiero%20consultar%20por%20el%20curso%20PIC16F84A.">Hablar con HardCBA</a></div></section>
+  </main>
+  <footer><div class="wrap">HardCBA · Estocolmo 3350, Córdoba, Argentina · <a href="https://github.com/juliohernandorena80/PIC16F84A-Curso-Practico">Repositorio del curso</a></div></footer>
+</body>
+</html>
