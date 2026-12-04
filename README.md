@@ -1,3 +1,4 @@
+![Logo HardCBA](00-Recursos-y-Hardware/logo_hardcba.jpg)
 # Curso Práctico de Microcontroladores PIC16F84A - HardCBA
 
 Formación práctica en español para aprender a programar, cablear y depurar el PIC16F84A desde las primeras salidas digitales hasta un proyecto integrador. Cada módulo incluye código CCS C, conexiones y una guía de prueba.
