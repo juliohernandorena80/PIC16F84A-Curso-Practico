@@ -26,6 +26,18 @@ Cada práctica contiene `Codigo/`, `Simulacion/` y `Esquematico/`. Revisá las i
 
 El kit contempla PIC16F84A-04/P, zócalo DIP-18, cristal de 4 MHz, capacitores, protoboard, fuente MB102, display de 7 segmentos, transistores, resistencias, LEDs, pulsadores, potenciómetro y cables Dupont. El detalle de cantidades y función está en la [BOM del kit](00-Recursos-y-Hardware/BOM_Kit_Fisico.md).
 
+## Modalidades y precios
+
+| Modalidad | Incluye | Precio |
+|---|---|---:|
+| Pack Digital Autoguiado | Material digital para avanzar a tu ritmo, prácticas y guías del curso | **ARS 19.990** |
+| Curso Completo con Videos y Certificado | Recorrido guiado con videos y certificado de finalización | **ARS 39.990** |
+| Curso Completo + Kit Físico | Curso completo y kit de componentes HardCBA | **ARS 89.990** |
+
+Para comprar, escribinos por [WhatsApp](https://wa.me/5493515335996?text=Hola%20HardCBA%2C%20quiero%20comprar%20una%20modalidad%20del%20curso%20PIC16F84A.%20Enviame%20el%20link%20de%20pago%20de%20Mercado%20Pago.). Te enviamos el enlace de pago de Mercado Pago y coordinamos la entrega del contenido. Para la opción con kit, consultá disponibilidad y envío antes de pagar.
+
+El repositorio público contiene código y documentación bajo la licencia indicada en [LICENSE](LICENSE); la compra no restringe el acceso a esos archivos públicos. Los beneficios pagos se coordinan y entregan fuera de este repositorio. Los precios están expresados en pesos argentinos.
+
 ## Uso y seguridad
 
 Compilá el `main.c` de la práctica seleccionada, programá el HEX y verificá alimentación, orientación del PIC y resistencias antes de energizar. No conectes el PIC directamente a señales de 12 V ni a una interfaz RS-232 con niveles positivos/negativos; usá un adaptador apropiado.
